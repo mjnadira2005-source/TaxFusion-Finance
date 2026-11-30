@@ -1,0 +1,19 @@
+
+# Maven build output
+target/
+
+# Compiled Java files
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
